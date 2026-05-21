@@ -9,10 +9,12 @@ import {
   CalendarCheck,
   MapPin,
 } from "lucide-react";
+import GtmDebugLogger from "../components/GtmDebugLogger";
 
 export default function ThankYouPage() {
   return (
     <main className="relative min-h-screen overflow-hidden bg-[#f7f4ec] px-4 py-8 sm:px-6 lg:px-10">
+      <GtmDebugLogger pageName="thank-you" />
       {/* Background Effects */}
       <div className="absolute left-1/2 top-0 h-[520px] w-[520px] -translate-x-1/2 rounded-full bg-[#BD9E5A]/20 blur-[140px]" />
       <div className="absolute bottom-0 right-0 h-[380px] w-[380px] rounded-full bg-white blur-[110px]" />

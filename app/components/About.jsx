@@ -16,17 +16,12 @@ const About = () => {
 
         {/* Paragraph 1 */}
         <p className="mt-6 text-[15px] leading-relaxed text-black/80 sm:text-[16px]">
-          A thoughtfully planned low-rise residential community spread across
-          8.64 acres with just 504 premium homes, designed around light,
-          ventilation, greenery, privacy, and community living.
+          Casagrand Moondance is designed for a life with more space and less adjusting. Thoughtfully planned around open spaces, natural light, and low-density living, every home feels calm, open, and comfortable. 
         </p>
 
         {/* Paragraph 2 */}
         <p className="mt-5 text-[15px] leading-relaxed text-black/80 sm:text-[16px]">
-          With super spacious 2 & 3 BHK apartments, expansive courtyards, 69+
-          amenities, a grand clubhouse and seamless connectivity off Mysore Road
-          near RR Nagar, Moondance brings back a calmer, more open way of
-          living.
+          From grand courtyards to lifestyle amenities, every detail is crafted to bring ease into everyday living. A community where comfort, connection, and space come together beautifully.
         </p>
 
         {/* Closing Line */}

@@ -9,7 +9,7 @@ const priceRows = [
     bhk: "2 BHK",
     launchSqft: "5199",
     area: "1171 - 1470 Sq.ft",
-    price: "₹72L - ₹86L",
+    price: "₹73L - ₹86L",
   },
   {
     projectName: "Off Mysore Road",

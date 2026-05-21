@@ -3,6 +3,11 @@
 import React, { createContext, useContext, useState } from "react";
 import { Mail, Phone, Send, User, X, CalendarCheck, Loader2 } from "lucide-react";
 import { useRouter } from "next/navigation";
+import { useUTMs } from "@/hooks/useUTMs";
+import {
+  buildMoondanceLeadPayload,
+  submitSalesforceLead,
+} from "@/lib/salesforceClient";
 
 const LeadFormContext = createContext(null);
 const INDIAN_MOBILE_REGEX = /^[6-9]\d{9}$/;
@@ -25,6 +30,7 @@ export const LeadFormFields = ({
   className = "",
 }) => {
   const router = useRouter();
+  const utmContext = useUTMs();
 
   const [formData, setFormData] = useState({
     name: "",
@@ -72,24 +78,16 @@ export const LeadFormFields = ({
     setStatus("loading");
 
     try {
-      const payload = {
-        name: formData.name,
-        phone,
-        email: formData.email,
-        source,
-        pageUrl:
-          typeof window !== "undefined" ? window.location.href : "",
-        project: "Casagrand Moondance",
-        createdAt: new Date().toISOString(),
-      };
-
-      await fetch("/api/leads", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
+      const payload = buildMoondanceLeadPayload(
+        {
+          fullName: formData.name,
+          phone,
+          email: formData.email,
         },
-        body: JSON.stringify(payload),
-      });
+        utmContext,
+      );
+
+      await submitSalesforceLead(payload);
 
       setStatus("success");
 

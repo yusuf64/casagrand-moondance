@@ -13,7 +13,7 @@ const stats = [
   {
     icon: IndianRupee,
     label: "Price",
-    value: "₹72L - ₹1.08Cr Onwards*",
+    value: "₹73L - ₹1.08Cr Onwards*",
   },
   {
     icon: Building2,

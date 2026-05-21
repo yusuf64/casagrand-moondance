@@ -47,16 +47,11 @@ export default function SustainabilitySection() {
           </h3>
 
           <p className="mt-4 text-[14px] leading-relaxed text-black/70 sm:text-[15px]">
-            Designed across 8.64 acres, Casagrand Moondance brings together
-            landscaped open spaces, low-rise planning, natural light,
-            ventilation, and community areas that encourage balanced and
-            comfortable urban living.
+            ●	Grand Foyers: Because every grand entry deserves a grand welcome space, complete with a statement veneer-finish main door and a digital door lock
           </p>
 
           <p className="mt-3 text-[14px] leading-relaxed text-black/70 sm:text-[15px]">
-            The project focuses on creating a calmer residential environment
-            with open greenery, lifestyle amenities, and thoughtfully planned
-            spaces for families, Off Mysore Road, 10mins from RR nagar, Bengaluru.
+            ●	The ‘Neighbour - Free’ View: Windows and balconies are oriented to enjoy podium or green views, ensuring no overlooking into another apartment
           </p>
 
           {/* Button */}

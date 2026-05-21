@@ -31,7 +31,7 @@ const quickInfo = [
   },
   {
     icon: IndianRupee,
-    label: "₹72L Onwards*",
+    label: "₹73L Onwards*",
   },
 ];
 
@@ -76,7 +76,7 @@ export default function Header() {
             aria-label="Casagrand Moondance Home"
           >
             <img
-              src="/logo.png"
+              src="/logo-new.png"
               alt="Casagrand Moondance"
               className="h-9 w-auto object-contain sm:h-10 lg:h-11"
             />
@@ -141,7 +141,7 @@ export default function Header() {
                 aria-label="Casagrand Moondance Home"
               >
                 <img
-                  src="/logo.png"
+                  src="/logo-new.png"
                   alt="Casagrand Moondance"
                   className="h-10 w-auto object-contain"
                 />
